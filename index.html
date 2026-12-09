@@ -144,6 +144,15 @@ body.locked{overflow:hidden;height:100vh}
 .wrap.switching{animation:tf .6s var(--ease)}
 @keyframes tf{from{opacity:.4;transform:scale(.99)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}.cbis,.jk-ur{clip-path:none}.jk-en,.jk-mean{opacity:1;letter-spacing:.08em;transform:none}.dust,.jk-pen{display:none}.fr rect,.cframe rect{stroke-dashoffset:0}}
+  html{-webkit-text-size-adjust:100%;width:100%;overflow-x:hidden}
+body{width:100%;min-width:0;max-width:100vw;overflow-x:hidden}
+.wrap{width:100%;max-width:454px;margin-left:auto;margin-right:auto}
+.card{width:100%}
+.title{font-size:clamp(28px,8vw,34px)}
+.dg{min-width:0;flex:1}
+.dg b{font-size:clamp(30px,11vw,52px)}
+.sep{font-size:28px}
+.fin{overflow:hidden}
 </style>
 </head>
 <body class="locked" data-theme="terracotta">
